@@ -1,0 +1,19 @@
+<?xml version="1.0"?>
+<info>
+	<id>foodlist</id>
+	<name>Food List</name>
+	<summary>Track long-term household items and see when you need to rebuy them</summary>
+	<description>Track items like toilet paper, cleaning supplies, and other household essentials. See how long they last and get notified when it's time to restock.</description>
+	<version>1.0.0</version>
+	<licence>agpl</licence>
+	<author>Your Name</author>
+	<namespace>FoodList</namespace>
+	<category>productivity</category>
+	<dependencies>
+		<nextcloud min-version="28" max-version="30"/>
+	</dependencies>
+	<navigation>
+		<entry id="foodlist" name="Food List" order="10" icon="icon-foodlist">/foodlist</entry>
+	</navigation>
+</info>
+
